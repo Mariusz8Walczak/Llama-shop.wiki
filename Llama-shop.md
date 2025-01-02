@@ -42,9 +42,10 @@ The purpose of the RoboLLama project is to revolutionize the way people interact
 
 ---
 
-#Lean Canvas
+# Lean Canvas
 ![roboLLama_2025-01-02_11-29-31](https://github.com/user-attachments/assets/be2d5b74-e980-4790-94c9-e8612cb9b748)
 
+---
 
 # MVP Assumptions
 
