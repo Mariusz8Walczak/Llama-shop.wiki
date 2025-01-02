@@ -39,3 +39,38 @@ The purpose of the RoboLLama project is to revolutionize the way people interact
 
 4. **Generate consistent revenue**  
    Start with direct sales while building long-term revenue streams, such as subscriptions for premium features and maintenance services.
+
+---
+
+#Lean Canvas
+![roboLLama_2025-01-02_11-29-31](https://github.com/user-attachments/assets/be2d5b74-e980-4790-94c9-e8612cb9b748)
+
+
+# MVP Assumptions
+
+1. **Minimal Functionality, Maximum Impact**  
+   The MVP will focus on delivering the simplest e-commerce experience to begin selling RoboLLamas quickly and effectively.
+
+2. **Core Features for Launch**  
+   - A functional product catalog displaying all available RoboLLama models.
+   - Product pages with basic descriptions, images, and an "Add to Cart" option.
+   - A simple shopping cart and checkout process, including payment integration.
+   - Email notifications for order confirmations.
+
+3. **Marketing Essentials**  
+   - A visually appealing homepage with clear call-to-actions (CTAs) to guide users.
+   - Initial SEO setup to drive organic traffic to the site.
+   - Integration with social media for promotional efforts.
+
+4. **Rapid Development and Testing**  
+   - Prioritize speed of development with essential features only.
+   - Conduct usability testing to ensure the shopping experience is intuitive.
+
+5. **Revenue-First Approach**  
+   - Focus on converting visitors into customers as quickly as possible.
+   - Ensure the platform supports the primary revenue stream of direct product sales.
+
+6. **Foundation for Future Growth**  
+   - Build a scalable backend that allows for the addition of advanced features (e.g., loyalty programs, product comparisons) as the business grows.
+   - Ensure the MVP can easily integrate with future updates and expansions.
+
